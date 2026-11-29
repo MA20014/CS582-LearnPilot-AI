@@ -1,0 +1,6 @@
+PYTHON LISTS AND DICTIONARIES
+Beginner: Lists store ordered items. Example: colors = ["red", "blue"]; colors[0] is "red". Dictionaries map keys to values. Example: student = {"name": "Alice", "score": 80}; student["score"] is 80.
+Intermediate: append adds a list item; len returns the number of items. List slicing excludes the stop index. Dictionary get can supply a default for a missing key. items() iterates over key-value pairs.
+Advanced: Lists and dictionaries are mutable. Assignment can create aliases rather than copies. A shallow copy does not recursively copy nested objects. Dictionary keys must be hashable.
+Common mistakes: Accessing an invalid list index raises IndexError; indexing a missing dictionary key raises KeyError; confusing indexes with dictionary keys.
+Practice: What is [10, 20, 30][1]? What is {"a": 1}.get("b", 0)? Answers: 20; 0.

@@ -1,0 +1,6 @@
+PYTHON VARIABLES
+Beginner: A variable is a name bound to a value. Example: age = 20; print(age) displays 20. Names are case-sensitive. Use letters, underscores and digits, but never start with a digit or use a reserved keyword. Spaces inside identifiers are invalid.
+Intermediate: Reassignment changes the value associated with a name. Example: x = 10; x = 5; print(x) displays 5. Python names can refer to objects of different types over time.
+Advanced: Assignment binds names to objects; it does not necessarily copy objects. Two names can refer to the same mutable list. Use descriptive names and avoid shadowing built-ins.
+Common mistakes: 1age is invalid; class is reserved; age and Age are distinct. Whitespace around an identifier is not part of its name. print(x) displays the current value of x when it is defined.
+Practice: Is student_name valid? Why is 2ndPlace invalid? What does print(x) display after x = 7? Answers: yes; starts with a digit; 7.

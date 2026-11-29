@@ -1,0 +1,9 @@
+PYTHON LOOPS
+Beginner: A for loop iterates over an iterable. Example:
+for i in range(3):
+    print(i)
+This prints 0, 1, 2. A while loop repeats while its condition is true.
+Intermediate: break exits the nearest loop; continue skips the rest of the current iteration. range(start, stop, step) excludes stop. enumerate provides index and value.
+Advanced: Nested loops multiply iteration counts when their ranges are independent. Prefer direct iteration when indexes are unnecessary. A loop else block runs if the loop finishes without break.
+Common mistakes: Off-by-one errors, forgetting to update a while-loop counter, and modifying a collection while iterating over it.
+Practice: List range(1, 4). What does break do? Answers: 1, 2, 3; exits the nearest loop.

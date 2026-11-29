@@ -1,0 +1,10 @@
+PYTHON CONDITIONALS
+Beginner: if executes a block when a condition is true. elif checks another condition; else handles remaining cases. Example:
+if age >= 18:
+    print("Adult")
+else:
+    print("Minor")
+Intermediate: Use == for equality, != for inequality, and, or, not for Boolean logic. An if/elif chain executes only the first matching branch.
+Advanced: Boolean operators short-circuit. In a and b, b is evaluated only if a is truthy. Use parentheses to clarify compound conditions and avoid unnecessary nesting.
+Common mistakes: Using = instead of == in comparisons; incorrect indentation; ordering broad conditions before narrower ones.
+Practice: What prints for age = 20 in the example? Is 5 > 3 and 2 > 4 true? Answers: Adult; False.

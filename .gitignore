@@ -1,0 +1,185 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+
+# Credentials
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# Local databases
+chroma_db/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Uploaded documents
+uploads/
+
+# Backups
+*.bak
+
+# Generated learning materials
+generated_notes/
+generated_videos/
+exports/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# ==========================================================
+# LEARNPILOT AI
+# STAGE 10C - SECURITY AND REPOSITORY PROTECTION
+# ==========================================================
+
+# ----------------------------------------------------------
+# 1. API KEYS AND PRIVATE CONFIGURATION
+# ----------------------------------------------------------
+
+.env
+.env.*
+!.env.example
+
+.streamlit/secrets.toml
+secrets.toml
+secrets.json
+credentials.json
+
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ----------------------------------------------------------
+# 2. PYTHON VIRTUAL ENVIRONMENTS
+# ----------------------------------------------------------
+
+.venv/
+venv/
+env/
+ENV/
+
+# ----------------------------------------------------------
+# 3. PYTHON GENERATED FILES
+# ----------------------------------------------------------
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ----------------------------------------------------------
+# 4. STUDENT DATABASES AND LOCAL RECORDS
+# ----------------------------------------------------------
+
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+student_data/
+student_records/
+student_exports/
+workflow_exports/
+
+# ----------------------------------------------------------
+# 5. CHROMADB LOCAL VECTOR STORAGE
+# ----------------------------------------------------------
+
+chroma_db/
+chroma_storage/
+.chroma/
+
+# Knowledge base content requires publication review
+/knowledge_base/
+
+# ----------------------------------------------------------
+# 6. DEVELOPMENT BACKUPS AND ARCHIVES
+# ----------------------------------------------------------
+
+*.bak
+*.backup
+*.old
+*.tmp
+
+stage*_backup*/
+stage*_before*/
+stage*_archive*/
+
+development_archive/
+development_backups/
+backups/
+archives/
+
+LearnPilot_AI_*_Backup*/
+
+# ----------------------------------------------------------
+# 7. DEVELOPMENT REPORTS AND DEBUG OUTPUTS
+# ----------------------------------------------------------
+
+/stage[0-9]*.txt
+*_debug.txt
+*.log
+
+# ----------------------------------------------------------
+# 8. GENERATED STUDENT DOCUMENTS
+# ----------------------------------------------------------
+
+/learnpilot_*.pdf
+
+generated_pdfs/
+generated_notes/
+generated_reports/
+exports/
+downloads/
+
+# ----------------------------------------------------------
+# 9. OPERATING SYSTEM FILES
+# ----------------------------------------------------------
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ----------------------------------------------------------
+# 10. EDITOR CONFIGURATION
+# ----------------------------------------------------------
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----------------------------------------------------------
+# 11. DISTRIBUTION AND BUILD FILES
+# ----------------------------------------------------------
+
+build/
+dist/
+*.egg-info/
+
+# ==========================================================
+# END OF LEARNPILOT AI SECURITY PROTECTION RULES
+# ==========================================================

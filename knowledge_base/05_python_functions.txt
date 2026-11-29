@@ -1,0 +1,10 @@
+PYTHON FUNCTIONS
+Beginner: Functions group reusable behavior. Example:
+def add(a, b):
+    return a + b
+print(add(2, 3))
+This prints 5. Parameters appear in the definition; arguments are supplied in a call.
+Intermediate: return sends a result to the caller and ends the function. A function without an explicit return value returns None. Local names generally belong to the function scope.
+Advanced: Default arguments are evaluated when a function is defined. Avoid mutable defaults; use None and create a new list inside the function. Functions can be passed as values.
+Common mistakes: Confusing print with return, missing arguments, and using a local variable outside its scope.
+Practice: What does add(4, 6) return? What does a function without return return? Answers: 10; None.

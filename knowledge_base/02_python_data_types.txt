@@ -1,0 +1,6 @@
+PYTHON DATA TYPES
+Beginner: int represents integers, float represents floating-point numbers, str represents text, and bool represents True or False. Examples: 7, 3.5, "hello", True. Use type(value) to inspect a type.
+Intermediate: int("42") returns 42; str(42) returns "42". input() returns a string. The expression "2" + "3" produces "23", whereas 2 + 3 produces 5.
+Advanced: Floating-point arithmetic can have rounding error. None represents absence of a value. Empty strings and collections are false in Boolean contexts. Use isinstance for type checks.
+Common mistakes: int("hello") raises ValueError; adding a string to an integer raises TypeError. bool("False") is True because the string is nonempty.
+Practice: What is type(3.5)? What is int("12") + 3? What is bool("")? Answers: float; 15; False.
