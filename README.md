@@ -126,8 +126,7 @@ python -m streamlit run app.py
 ```
 
 Open:
-
-[http://localhost:8501](https://learnpilot-ai.streamlit.app)
+https://learnpilot-ai.streamlit.app/
 
 ## Application Navigation
 
